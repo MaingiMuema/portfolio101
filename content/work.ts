@@ -10,6 +10,8 @@ export type CaseStudy = {
   role: string;
   engagement: string;
   image: string;
+  imageWidth: number;
+  imageHeight: number;
   link?: WorkLink;
   links?: WorkLink[];
   scope: string[];
@@ -44,6 +46,8 @@ const caseStudyData: Omit<CaseStudy, "index">[] = [
     role: "Product design, frontend engineering, content strategy",
     engagement: "Product concept and digital platform",
     image: "/kfss.png",
+    imageWidth: 1918,
+    imageHeight: 908,
     link: { label: "kfss-web.vercel.app", href: "https://kfss-web.vercel.app/" },
     scope: [
       "Positioning and product narrative",
@@ -95,6 +99,8 @@ const caseStudyData: Omit<CaseStudy, "index">[] = [
     role: "Product engineering, UI systems, frontend development",
     engagement: "Platform design and frontend build",
     image: "/leftfoot-sports.png",
+    imageWidth: 1917,
+    imageHeight: 905,
     link: {
       label: "leftfoot-sports-web.vercel.app",
       href: "https://leftfoot-sports-web.vercel.app/",
@@ -147,6 +153,8 @@ const caseStudyData: Omit<CaseStudy, "index">[] = [
     role: "Developer, property platforms",
     engagement: "Multi-market platform delivery",
     image: "/Propertyfinder.png",
+    imageWidth: 1355,
+    imageHeight: 647,
     links: [
       { label: "propertyfinder.ke", href: "https://www.propertyfinder.ke" },
       { label: "propertyfinder.ug", href: "https://www.propertyfinder.ug" },
@@ -203,6 +211,8 @@ const caseStudyData: Omit<CaseStudy, "index">[] = [
     role: "UI/UX and brand contribution, as part of a team",
     engagement: "Early product direction",
     image: "/Akibaplus.png",
+    imageWidth: 1919,
+    imageHeight: 909,
     link: { label: "akibaplus.co.ke", href: "https://akibaplus.co.ke" },
     scope: [
       "Early interface mockups",
@@ -244,6 +254,8 @@ const caseStudyData: Omit<CaseStudy, "index">[] = [
     role: "Product design, frontend development",
     engagement: "Digital product experience",
     image: "/lumo.png",
+    imageWidth: 1919,
+    imageHeight: 871,
     link: { label: "lumo.co.ke", href: "https://lumo.co.ke/" },
     scope: [
       "Product presentation",
@@ -291,6 +303,8 @@ const caseStudyData: Omit<CaseStudy, "index">[] = [
     role: "Product storytelling, UI/UX design, frontend build",
     engagement: "Concept and brand experience",
     image: "/thecodedtomorrow.png",
+    imageWidth: 1909,
+    imageHeight: 904,
     link: {
       label: "the-coded-tomorrow.vercel.app",
       href: "https://the-coded-tomorrow.vercel.app/",
@@ -355,7 +369,7 @@ export const caseStudies: CaseStudy[] = studyOrder.map((slug, position) => {
   };
 });
 
-export const moreProjects = [
+const moreProjects: Omit<Project, "external" | "caseStudy">[] = [
   {
     name: "VectorAfriq",
     category: "Property platform",
@@ -363,6 +377,8 @@ export const moreProjects = [
       "A real estate platform supporting listings, property discovery and visibility.",
     href: "https://vectorafriqproperties.co.ke",
     image: "/VectorAfriq.png",
+    imageWidth: 1351,
+    imageHeight: 641,
   },
   {
     name: "Learnwise Technologies",
@@ -371,6 +387,8 @@ export const moreProjects = [
       "Education technology products and digital systems for modern schools.",
     href: "https://www.learnwisetech.com/",
     image: "/learnwise.png",
+    imageWidth: 1917,
+    imageHeight: 900,
   },
   {
     name: "Credwave",
@@ -379,6 +397,8 @@ export const moreProjects = [
       "A fintech-oriented digital experience shaped around trust, usability and conversion.",
     href: "https://www.credwave.com",
     image: "/Credwave.png",
+    imageWidth: 1352,
+    imageHeight: 642,
   },
   {
     name: "Viva Global",
@@ -394,6 +414,8 @@ export const moreProjects = [
       "A school-focused digital platform built around administration, visibility and connected operations.",
     href: "https://shulenetwork.co.ke/",
     image: "/shulenet.png",
+    imageWidth: 1366,
+    imageHeight: 594,
   },
   {
     name: "Forecast 254",
@@ -402,6 +424,8 @@ export const moreProjects = [
       "A Kenya-focused prediction market exploring event-based forecasting and engagement.",
     href: "https://forecast254.vercel.app/",
     image: "/forecast254.png",
+    imageWidth: 1920,
+    imageHeight: 878,
   },
   {
     name: "Aminiblock",
@@ -410,6 +434,8 @@ export const moreProjects = [
       "A trust-led digital product exploring blockchain-based credential verification.",
     href: "https://aminiblock101.vercel.app/",
     image: "/Aminiblock.png",
+    imageWidth: 1352,
+    imageHeight: 642,
   },
   {
     name: "USD-Flash",
@@ -418,6 +444,8 @@ export const moreProjects = [
       "A fintech product experience built around clarity, trust and speed.",
     href: "https://usd-flash.vercel.app/",
     image: "/usd-flash.png",
+    imageWidth: 1917,
+    imageHeight: 887,
   },
   {
     name: "FlashSlides",
@@ -426,6 +454,8 @@ export const moreProjects = [
       "A structured presentation and knowledge-delivery experience for digital learning.",
     href: "https://on-the-know.vercel.app/",
     image: "/flashslides.png",
+    imageWidth: 1920,
+    imageHeight: 881,
   },
   {
     name: "Perpetua",
@@ -434,6 +464,8 @@ export const moreProjects = [
       "A corporate web experience with strong product and brand presentation.",
     href: "https://perpetua-steel.vercel.app/",
     image: "/perpetua.png",
+    imageWidth: 1897,
+    imageHeight: 887,
   },
   {
     name: "Explorer Game",
@@ -442,6 +474,8 @@ export const moreProjects = [
       "An immersive browser-based interactive built around play, motion and engagement.",
     href: "https://simple-plane-game.vercel.app/",
     image: "/explorer.png",
+    imageWidth: 1912,
+    imageHeight: 887,
   },
   {
     name: "FTUSDT",
@@ -450,6 +484,8 @@ export const moreProjects = [
       "A digital asset interface exploring fast-moving market and data experiences.",
     href: "https://ftusdt.vercel.app/",
     image: "/FTUSDT.png",
+    imageWidth: 1895,
+    imageHeight: 893,
   },
   {
     name: "Brandlogs",
@@ -458,6 +494,8 @@ export const moreProjects = [
       "A polished digital presence built to communicate creative capability and modern execution.",
     href: "https://brandlogs.co.ke",
     image: "/Brandlogs.png",
+    imageWidth: 1348,
+    imageHeight: 643,
   },
   {
     name: "Zeno's",
@@ -466,6 +504,8 @@ export const moreProjects = [
       "A brand-led digital experience built to sharpen online presence and presentation.",
     href: "https://zeno-s.vercel.app/",
     image: "/zeno-s.png",
+    imageWidth: 1878,
+    imageHeight: 891,
   },
   {
     name: "SCFF",
@@ -474,6 +514,8 @@ export const moreProjects = [
       "A services-focused web presence designed for clarity, credibility and reach.",
     href: "https://www.scff.llc",
     image: "/SCFF.png",
+    imageWidth: 1349,
+    imageHeight: 644,
   },
 ];
 
@@ -482,6 +524,8 @@ export type Project = {
   category: string;
   summary: string;
   image?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   href: string;
   external: boolean;
   caseStudy?: CaseStudy;
@@ -495,6 +539,8 @@ for (const study of caseStudies) {
     category: study.category,
     summary: study.summary,
     image: study.image,
+    imageWidth: study.imageWidth,
+    imageHeight: study.imageHeight,
     href: `/work/${study.slug}`,
     external: false,
     caseStudy: study,
@@ -507,6 +553,8 @@ for (const project of moreProjects) {
     category: project.category,
     summary: project.summary,
     image: project.image,
+    imageWidth: project.imageWidth,
+    imageHeight: project.imageHeight,
     href: project.href,
     external: true,
   });

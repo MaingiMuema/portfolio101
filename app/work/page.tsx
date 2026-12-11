@@ -45,13 +45,14 @@ function ProjectRow({ project, position }: { project: Project; position: number 
 
       <div className="md:col-span-5">
         {project.image ? (
-          <div className="relative aspect-[16/10] overflow-hidden bg-ink/5 ring-1 ring-ink/10">
+          <div className="overflow-hidden bg-ink/5 ring-1 ring-ink/10">
             <Image
               src={project.image}
               alt={`${project.name} — ${project.category}`}
-              fill
+              width={project.imageWidth ?? 1600}
+              height={project.imageHeight ?? 770}
               sizes="(max-width: 768px) 100vw, 40vw"
-              className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+              className="h-auto w-full"
             />
           </div>
         ) : (

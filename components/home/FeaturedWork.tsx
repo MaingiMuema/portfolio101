@@ -50,14 +50,15 @@ function WorkCard({ project, position }: { project: Project; position: number })
       </div>
 
       <div className="md:col-span-5">
-        <div className="relative aspect-[16/11] overflow-hidden bg-ink/5 ring-1 ring-ink/10">
+        <div className="relative overflow-hidden bg-ink/5 ring-1 ring-ink/10">
           {project.image ? (
             <Image
               src={project.image}
               alt={`${project.name} — ${project.category}`}
-              fill
+              width={project.imageWidth ?? 1600}
+              height={project.imageHeight ?? 770}
               sizes="(max-width: 768px) 100vw, 40vw"
-              className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+              className="h-auto w-full"
             />
           ) : null}
           <div

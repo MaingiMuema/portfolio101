@@ -131,14 +131,15 @@ export default function CaseStudyPage({ params }: PageProps) {
         </div>
 
         <div className="wrap">
-          <div className="relative aspect-[16/9] w-full overflow-hidden border border-white/10 bg-ink-soft">
+          <div className="w-full overflow-hidden border border-white/10 bg-ink-soft">
             <Image
               src={study.image}
               alt={`${study.name} — ${study.category}`}
-              fill
+              width={study.imageWidth}
+              height={study.imageHeight}
               priority
               sizes="(max-width: 1240px) 100vw, 1240px"
-              className="object-cover object-top"
+              className="h-auto w-full"
             />
           </div>
         </div>
