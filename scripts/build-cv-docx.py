@@ -128,7 +128,7 @@ def build(cv: dict) -> str:
 
     contact = "  ·  ".join([
         "manlikemaingi@gmail.com",
-        "+254 112 246 573",
+        "+254 708 015 054",
         "Nairobi, Kenya",
         "linkedin.com/in/muema-mark-maingi",
         "github.com/MaingiMuema",
